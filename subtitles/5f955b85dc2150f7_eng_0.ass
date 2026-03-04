@@ -1,0 +1,411 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:23.57,0:00:25.85,Default,,0,0,0,,THE BURGERS ARE CHEESED,\NTHE DOGS ARE HOT,
+Dialogue: 0,0:00:25.93,0:00:28.21,Default,,0,0,0,,AND THE FIREWORKS\NARE ABOUT TO BEGIN.
+Dialogue: 0,0:00:28.29,0:00:30.61,Default,,0,0,0,,MAN, I LOVE THE FOURTH OF JULY!
+Dialogue: 0,0:00:30.69,0:00:33.81,Default,,0,0,0,,PLEASE, THIS IS A CELEBRATION\NOF THE MONTH JULY,
+Dialogue: 0,0:00:33.89,0:00:35.29,Default,,0,0,0,,OR OF THE NUMBER 4?
+Dialogue: 0,0:00:35.37,0:00:37.21,Default,,0,0,0,,NEITHER.\NIT'S INDEPENDENCE DAY,
+Dialogue: 0,0:00:37.29,0:00:38.77,Default,,0,0,0,,SORT OF LIKE\NAMERICA'S BIRTHDAY.
+Dialogue: 0,0:00:38.85,0:00:42.29,Default,,0,0,0,,OH, SHOULD WE THEN BAKE\NTHE AMERICA A CAKE?
+Dialogue: 0,0:00:42.37,0:00:44.01,Default,,0,0,0,,NO CAKE AND NO TEA!
+Dialogue: 0,0:00:44.09,0:00:46.61,Default,,0,0,0,,{\i1}SEE, IT ALL STARTED\NBACK IN 1492{\i0}
+Dialogue: 0,0:00:46.69,0:00:48.81,Default,,0,0,0,,{\i1}WITH THIS TEA PARTY IN BOSTON.{\i0}
+Dialogue: 0,0:00:48.89,0:00:51.13,Default,,0,0,0,,{\i1}KING GEORGE--\NOR MAYBE IT WAS KING NORM.{\i0}
+Dialogue: 0,0:00:51.21,0:00:53.89,Default,,0,0,0,,{\i1}ANYWAY, THE BRITISH WERE TRYING\NTO MAKE THE COLONISTS DRINK{\i0}
+Dialogue: 0,0:00:53.97,0:00:55.13,Default,,0,0,0,,{\i1}ALL THIS TEA,{\i0}
+Dialogue: 0,0:00:55.21,0:00:57.25,Default,,0,0,0,,{\i1}BUT THEY WERE LIKE,\N"DUDE! NO WA Y!{\i0}
+Dialogue: 0,0:00:57.33,0:00:58.65,Default,,0,0,0,,{\i1}WE'RE SICK OF NASTY OLD TEA{\i0}
+Dialogue: 0,0:00:58.73,0:01:00.73,Default,,0,0,0,,{\i1}AND YOUR CRUMMY\NENGLISH MUFFINS."{\i0}
+Dialogue: 0,0:01:01.49,0:01:03.65,Default,,0,0,0,,SO THEY DECIDED,\N"REVOLUTION!"
+Dialogue: 0,0:01:04.97,0:01:07.65,Default,,0,0,0,,WHERE'D YOU LEARN HISTORY?\NA CEREAL BOX?
+Dialogue: 0,0:01:08.05,0:01:09.65,Default,,0,0,0,,WHAT'S YOUR POINT?
+Dialogue: 0,0:01:10.05,0:01:12.69,Default,,0,0,0,,OKAY, THE FIREWORKS SHOULD BE\NSTARTING IN FIVE...
+Dialogue: 0,0:01:12.77,0:01:13.81,Default,,0,0,0,,[ALL]\NFOUR...
+Dialogue: 0,0:01:13.89,0:01:15.25,Default,,0,0,0,,THREE...\NTWO...
+Dialogue: 0,0:01:15.81,0:01:18.21,Default,,0,0,0,,{\i1}HELLO, MY DUCKIES!{\i0}
+Dialogue: 0,0:01:18.29,0:01:19.97,Default,,0,0,0,,-[GASPS]\N-MAD MOD!
+Dialogue: 0,0:01:20.41,0:01:22.29,Default,,0,0,0,,{\i1}SO SORRY TO INTERRUPT,{\i0}
+Dialogue: 0,0:01:22.37,0:01:25.33,Default,,0,0,0,,{\i1}BUT YOUR REVOLUTION\NWILL NOT BE TELEVISED.{\i0}
+Dialogue: 0,0:01:25.41,0:01:28.49,Default,,0,0,0,,{\i1}MATTER OF FACT,\NIT'S BEEN OUTRIGHT CANCELED,{\i0}
+Dialogue: 0,0:01:28.57,0:01:31.49,Default,,0,0,0,,{\i1}AS IN IT NEVER HAPPENED!{\i0}
+Dialogue: 0,0:01:32.21,0:01:33.65,Default,,0,0,0,,DON'T LOOK!
+Dialogue: 0,0:01:42.49,0:01:46.21,Default,,0,0,0,,{\i1}[MAD{\i0} MOD] {\i1}YOU AMERICAN COLONIES\NHAVE BEEN REBELLIOUS LONG ENOUGH.{\i0}
+Dialogue: 0,0:01:46.29,0:01:47.53,Default,,0,0,0,,I'M RECLAIMING THIS CITY
+Dialogue: 0,0:01:47.61,0:01:50.61,Default,,0,0,0,,IN THE NAME\NOF JOLLY OLD ENGLAND,
+Dialogue: 0,0:01:50.69,0:01:54.65,Default,,0,0,0,,AND YOU LOT HAD BEST BOW DOWN\NBEFORE YOUR NEW RULER
+Dialogue: 0,0:01:54.73,0:01:57.01,Default,,0,0,0,,KING MODDY THE FIRST!
+Dialogue: 0,0:01:57.09,0:02:01.69,Default,,0,0,0,,[MOD LAUGHING]
+Dialogue: 0,0:02:01.77,0:02:03.41,Default,,0,0,0,,THAT WOULD BE ME.
+Dialogue: 0,0:02:05.53,0:02:08.37,Default,,0,0,0,,[MUSIC PLAYING]
+Dialogue: 0,0:02:08.45,0:02:10.37,Default,,0,0,0,,[SINGING IN JAPANESE]
+Dialogue: 0,0:02:12.77,0:02:13.85,Default,,0,0,0,,IJ' TEEN TITANS {\i1}H'{\i0}
+Dialogue: 0,0:02:13.93,0:02:15.97,Default,,0,0,0,,[SINGING IN JAPANESE]
+Dialogue: 0,0:02:18.13,0:02:19.81,Default,,0,0,0,,IJ' TEEN TITANS {\i1}H'{\i0}
+Dialogue: 0,0:02:19.89,0:02:21.85,Default,,0,0,0,,[SINGING IN JAPANESE]
+Dialogue: 0,0:02:29.53,0:02:31.49,Default,,0,0,0,,IJ' TEEN TITANS, GO IJ'
+Dialogue: 0,0:02:33.49,0:02:35.33,Default,,0,0,0,,[SINGING IN JAPANESE]
+Dialogue: 0,0:02:37.69,0:02:39.01,Default,,0,0,0,,IJ' TEEN TITANS {\i1}H'{\i0}
+Dialogue: 0,0:02:39.09,0:02:41.09,Default,,0,0,0,,[SINGING IN JAPANESE]
+Dialogue: 0,0:02:43.37,0:02:44.53,Default,,0,0,0,,IJ' TEEN TITANS {\i1}H'{\i0}
+Dialogue: 0,0:02:44.61,0:02:46.57,Default,,0,0,0,,[SINGING IN JAPANESE]
+Dialogue: 0,0:02:54.41,0:02:56.41,Default,,0,0,0,,IJ' TEEN TITANS, GO IJ'
+Dialogue: 0,0:02:58.69,0:03:00.29,Default,,0,0,0,,IJ' 1, 2, 3, 4, GO {\i1}H'{\i0}
+Dialogue: 0,0:03:00.37,0:03:01.53,Default,,0,0,0,,TEEN TITANS!
+Dialogue: 0,0:03:05.77,0:03:08.33,Default,,0,0,0,,{\i1}[MAD{\i0} MOD]\N{\i1}THE AMERICAN REVOLUTION WAS A HOAX.{\i0}
+Dialogue: 0,0:03:08.41,0:03:12.29,Default,,0,0,0,,{\i1}THE DECLARATION OF INDEPENDENCE\NIS A TISSUE OF LIES.{\i0}
+Dialogue: 0,0:03:12.37,0:03:15.17,Default,,0,0,0,,{\i1}THERE IS NO GEORGE WASHINGTON,\NAND THERE NEVER WAS.{\i0}
+Dialogue: 0,0:03:15.25,0:03:17.89,Default,,0,0,0,,{\i1}AND FROM NOW ON,\NTHEY'RE NOT COOKIES.{\i0}
+Dialogue: 0,0:03:17.97,0:03:20.05,Default,,0,0,0,,{\i1}THEY'RE CALLED BISCUITS.{\i0}
+Dialogue: 0,0:03:20.13,0:03:21.93,Default,,0,0,0,,SAY IT WITH ME.
+Dialogue: 0,0:03:22.01,0:03:25.17,Default,,0,0,0,,BISCUITS.
+Dialogue: 0,0:03:25.25,0:03:26.45,Default,,0,0,0,,THERE NOW.
+Dialogue: 0,0:03:26.53,0:03:29.01,Default,,0,0,0,,WE'LL HAVE YOU UNRULY YANKS\NACTING LIKE PROPER BRITS
+Dialogue: 0,0:03:29.09,0:03:30.57,Default,,0,0,0,,IN TIME FOR TEA.
+Dialogue: 0,0:03:30.65,0:03:32.05,Default,,0,0,0,,[CRASH]
+Dialogue: 0,0:03:32.81,0:03:34.61,Default,,0,0,0,,CLASS DISMISSED, MOD.
+Dialogue: 0,0:03:34.69,0:03:36.85,Default,,0,0,0,,YOUR TWISTED HISTORY LESSON\NIS OVER.
+Dialogue: 0,0:03:36.93,0:03:39.73,Default,,0,0,0,,OH, IS IT NOW,\NMY LITTLE SNOT?
+Dialogue: 0,0:03:39.81,0:03:40.81,Default,,0,0,0,,[BEEP]
+Dialogue: 0,0:03:40.89,0:03:41.93,Default,,0,0,0,,[SHOUTS]
+Dialogue: 0,0:03:44.93,0:03:46.77,Default,,0,0,0,,AREN'T YOU GETTING\NA LITTLE OLD FOR THIS?
+Dialogue: 0,0:03:46.85,0:03:48.21,Default,,0,0,0,,ON THE CONTRARY, LADDIE.
+Dialogue: 0,0:03:48.29,0:03:50.01,Default,,0,0,0,,I'M FEELING YOUNGER BY THE TICK.
+Dialogue: 0,0:03:50.09,0:03:51.97,Default,,0,0,0,,[ELECTRICITY CRACKLING]\N[BOTH GRUNTING]
+Dialogue: 0,0:03:55.13,0:03:56.25,Default,,0,0,0,,ROBIN!
+Dialogue: 0,0:03:58.93,0:04:00.61,Default,,0,0,0,,[LAUGHS]
+Dialogue: 0,0:04:02.13,0:04:04.05,Default,,0,0,0,,[GROANS]
+Dialogue: 0,0:04:06.09,0:04:09.25,Default,,0,0,0,,HA! THAT'LL PUT THE PEAS\NBACK IN YOUR PORRIDGE!
+Dialogue: 0,0:04:09.33,0:04:11.49,Default,,0,0,0,,[GROANS]
+Dialogue: 0,0:04:12.09,0:04:13.97,Default,,0,0,0,,YOU WILL CHANGE HIM BACK!
+Dialogue: 0,0:04:14.05,0:04:16.61,Default,,0,0,0,,SORRY, LOVE,\NBUT LIKE I'VE ALWAYS SAID,
+Dialogue: 0,0:04:16.69,0:04:18.69,Default,,0,0,0,,YOUTH IS WASTED ON THE YOUNG.
+Dialogue: 0,0:04:18.77,0:04:19.97,Default,,0,0,0,,TA-RA, TITANS!
+Dialogue: 0,0:04:27.45,0:04:29.41,Default,,0,0,0,,[SIGNAL BELL RINGING]
+Dialogue: 0,0:04:34.01,0:04:35.13,Default,,0,0,0,,CRUD.
+Dialogue: 0,0:04:35.21,0:04:37.01,Default,,0,0,0,,[CRASH]
+Dialogue: 0,0:04:38.29,0:04:41.17,Default,,0,0,0,,OH, WHERE HAS HE GONE\NWITH OUR FRIEND?
+Dialogue: 0,0:04:41.25,0:04:43.69,Default,,0,0,0,,MAYBE THE SAME PLACE\NHE WENT WITH OUR CITY.
+Dialogue: 0,0:04:52.93,0:04:54.93,Default,,0,0,0,,OH, LOOK, DEARIE,\NKIPPERS!
+Dialogue: 0,0:04:55.01,0:04:56.73,Default,,0,0,0,,NINE FOR 12 P.
+Dialogue: 0,0:04:56.81,0:05:00.17,Default,,0,0,0,,NO! THEY SMELL LIKE FISH!\NI HATE FISH!
+Dialogue: 0,0:05:02.33,0:05:04.17,Default,,0,0,0,,SPITTIN' SPOT, NIGEL!
+Dialogue: 0,0:05:04.25,0:05:06.57,Default,,0,0,0,,THE VICAR'S GOT\NA STOPPED-UP CHIMNEY!
+Dialogue: 0,0:05:06.65,0:05:07.93,Default,,0,0,0,,READ ALL 'BOUT IT!
+Dialogue: 0,0:05:08.01,0:05:11.21,Default,,0,0,0,,KING MODDY TEACHES\NTITANS A LESSON!
+Dialogue: 0,0:05:11.49,0:05:13.25,Default,,0,0,0,,HEY, WE'VE BEEN\NUNION JACKED!
+Dialogue: 0,0:05:13.33,0:05:15.21,Default,,0,0,0,,[STOMPING]
+Dialogue: 0,0:05:20.13,0:05:21.57,Default,,0,0,0,,HIT 'EM HARD,\NHIT 'EM FAST,
+Dialogue: 0,0:05:21.65,0:05:23.69,Default,,0,0,0,,AND WHATEVER YOU DO,\NDON'T LOOK AT THE...
+Dialogue: 0,0:05:23.77,0:05:24.77,Default,,0,0,0,,[GROANING]
+Dialogue: 0,0:05:24.85,0:05:26.45,Default,,0,0,0,,HYPNOSCREENS.
+Dialogue: 0,0:05:29.21,0:05:30.17,Default,,0,0,0,,[GUNFIRE]
+Dialogue: 0,0:05:30.25,0:05:32.05,Default,,0,0,0,,QUICK, MAKE HIM LAUGH.
+Dialogue: 0,0:05:32.69,0:05:34.01,Default,,0,0,0,,[GURGLING]
+Dialogue: 0,0:05:34.09,0:05:35.29,Default,,0,0,0,,UM...
+Dialogue: 0,0:05:35.37,0:05:36.45,Default,,0,0,0,,-[WHISTLE]\N-OH!
+Dialogue: 0,0:05:36.53,0:05:38.37,Default,,0,0,0,,[FARTING NOISES]
+Dialogue: 0,0:05:38.45,0:05:40.29,Default,,0,0,0,,[LAUGHING]
+Dialogue: 0,0:05:40.37,0:05:41.69,Default,,0,0,0,,SMASHING, LOVE!
+Dialogue: 0,0:05:41.77,0:05:43.45,Default,,0,0,0,,JOLLY GOOD LAUGH!
+Dialogue: 0,0:05:44.85,0:05:45.97,Default,,0,0,0,,[BELL TOLLS]\N[BEAST BOY SCREAMS]
+Dialogue: 0,0:05:46.05,0:05:48.29,Default,,0,0,0,,[ENGLISH ACCENT]\NOH, DEAR! I'M A TOMMY!
+Dialogue: 0,0:05:48.37,0:05:49.85,Default,,0,0,0,,A LIMEY!\NA BRIT!
+Dialogue: 0,0:05:51.09,0:05:53.33,Default,,0,0,0,,[CYBORG] YO, BRIT BOY!\NWE COULD USE A HAND!
+Dialogue: 0,0:05:53.41,0:05:55.41,Default,,0,0,0,,RIGHT, THEN!\NHAVE AT YOU!
+Dialogue: 0,0:05:55.49,0:05:56.61,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:05:56.69,0:05:57.81,Default,,0,0,0,,[SHOUTS]
+Dialogue: 0,0:06:00.53,0:06:01.81,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:06:03.01,0:06:04.25,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:06:04.33,0:06:05.61,Default,,0,0,0,,[GASPS]
+Dialogue: 0,0:06:07.01,0:06:08.69,Default,,0,0,0,,[GRUNTING]
+Dialogue: 0,0:06:08.77,0:06:10.61,Default,,0,0,0,,[GROANS]
+Dialogue: 0,0:06:12.29,0:06:14.85,Default,,0,0,0,,OH,BOY.\N[GRUNHNG]
+Dialogue: 0,0:06:14.93,0:06:16.53,Default,,0,0,0,,[SHOUTS]
+Dialogue: 0,0:06:19.01,0:06:20.01,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:06:20.77,0:06:22.37,Default,,0,0,0,,[GRUNTING]
+Dialogue: 0,0:06:23.57,0:06:24.65,Default,,0,0,0,,[SCREAMS]
+Dialogue: 0,0:06:25.93,0:06:26.97,Default,,0,0,0,,[SHOUTS]
+Dialogue: 0,0:06:31.25,0:06:32.21,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:06:33.93,0:06:35.81,Default,,0,0,0,,[ROARS]
+Dialogue: 0,0:06:45.25,0:06:46.41,Default,,0,0,0,,THEY ARE...
+Dialogue: 0,0:06:46.49,0:06:48.05,Default,,0,0,0,,QUITE DURABLE.
+Dialogue: 0,0:06:48.13,0:06:51.25,Default,,0,0,0,,BRITISH ENGINEERING, LOVE.\NFINEST IN THE WORLD.
+Dialogue: 0,0:06:51.33,0:06:53.61,Default,,0,0,0,,CAN YOU PLEASE STOP TALKING\NLIKE THAT?
+Dialogue: 0,0:06:53.69,0:06:54.65,Default,,0,0,0,,YOU'RE JUST JEALOUS
+Dialogue: 0,0:06:54.73,0:06:56.45,Default,,0,0,0,,BECAUSE I SOUND\NLIKE A ROCK STAR.
+Dialogue: 0,0:06:56.53,0:06:59.01,Default,,0,0,0,,[ROCK MUSIC PLAYING]
+Dialogue: 0,0:07:01.01,0:07:02.73,Default,,0,0,0,,STAND YOUR GROUND!\NWE CAN TAKE 'EM!
+Dialogue: 0,0:07:02.81,0:07:05.25,Default,,0,0,0,,[MARCHING]
+Dialogue: 0,0:07:05.33,0:07:06.85,Default,,0,0,0,,[RAVEN]\NBUT WE CAN'T TAKE ALL OF THEM.
+Dialogue: 0,0:07:07.81,0:07:09.73,Default,,0,0,0,,RUN AWAY!
+Dialogue: 0,0:07:13.81,0:07:16.77,Default,,0,0,0,,[CLOCK CHIMES]
+Dialogue: 0,0:07:27.33,0:07:28.29,Default,,0,0,0,,PHEW.
+Dialogue: 0,0:07:28.37,0:07:31.57,Default,,0,0,0,,JOLLY GOOD THING THOSE SQUADDIES\NDIDN'T FANCY A SWIM.
+Dialogue: 0,0:07:33.01,0:07:34.73,Default,,0,0,0,,[NORMAL ACCENT]\NDUDE! WHY'D YOU...
+Dialogue: 0,0:07:34.81,0:07:36.21,Default,,0,0,0,,[LAUGHS]\NSWEET!
+Dialogue: 0,0:07:36.29,0:07:37.53,Default,,0,0,0,,I'M AMERICAN!
+Dialogue: 0,0:07:37.61,0:07:38.73,Default,,0,0,0,,YOU'RE WELCOME.
+Dialogue: 0,0:07:38.81,0:07:39.89,Default,,0,0,0,,HEY!
+Dialogue: 0,0:07:39.97,0:07:41.01,Default,,0,0,0,,WE NEED A PLAN.
+Dialogue: 0,0:07:41.09,0:07:43.17,Default,,0,0,0,,WE HAVE TO STOP MAD MOD,\NSAVE ROBIN,
+Dialogue: 0,0:07:43.25,0:07:44.53,Default,,0,0,0,,AND TAKE BACK THE CITY.
+Dialogue: 0,0:07:44.61,0:07:45.65,Default,,0,0,0,,I KNOW THEY'RE TOUGH,
+Dialogue: 0,0:07:45.73,0:07:48.17,Default,,0,0,0,,BUT WE GOTTA TACKLE\NTHESE TIN TOYS HEAD ON.
+Dialogue: 0,0:07:48.25,0:07:49.61,Default,,0,0,0,,FULL FRONTAL ASSAULT!
+Dialogue: 0,0:07:49.69,0:07:51.89,Default,,0,0,0,,NO!\NWE MUST FIND ROBIN!
+Dialogue: 0,0:07:51.97,0:07:54.69,Default,,0,0,0,,ONCE ROBIN'S YOUTH IS RESTORED,\NHE WILL LEAD US TO VICTORY.
+Dialogue: 0,0:07:54.77,0:07:55.73,Default,,0,0,0,,[RAVEN]\NYOU'RE BOTH WRONG.
+Dialogue: 0,0:07:55.81,0:07:57.37,Default,,0,0,0,,MAD MOD'S BEHIND ALL THIS,
+Dialogue: 0,0:07:57.45,0:07:59.25,Default,,0,0,0,,SO WE HAVE TO SNEAK\NINTO HIS CONTROL ROOM
+Dialogue: 0,0:07:59.33,0:08:00.77,Default,,0,0,0,,AND TAKE HIM DOWN FIRST.
+Dialogue: 0,0:08:00.85,0:08:01.97,Default,,0,0,0,,NO WAY!
+Dialogue: 0,0:08:02.05,0:08:04.17,Default,,0,0,0,,[PATRIOTIC MUSIC PLAYING]
+Dialogue: 0,0:08:06.81,0:08:08.89,Default,,0,0,0,,WHAT WE NEED TO DO\NIS GO UNDERGROUND,
+Dialogue: 0,0:08:08.97,0:08:10.89,Default,,0,0,0,,ORGANIZE A RESISTANCE MOVEMENT,
+Dialogue: 0,0:08:10.97,0:08:14.29,Default,,0,0,0,,STARTING\NWITH A TRAINED GERBIL ARMY.
+Dialogue: 0,0:08:14.37,0:08:15.53,Default,,0,0,0,,[GASPS]\N[GRUNTS]
+Dialogue: 0,0:08:16.29,0:08:18.33,Default,,0,0,0,,[ALL SHOUTING AT ONCE]
+Dialogue: 0,0:08:21.09,0:08:22.53,Default,,0,0,0,,ENOUGH!
+Dialogue: 0,0:08:22.61,0:08:24.13,Default,,0,0,0,,ARGUING SOLVES NOTHING.
+Dialogue: 0,0:08:24.21,0:08:26.53,Default,,0,0,0,,WE NEED TO PICK A PLAN\NAND STICK WITH IT.
+Dialogue: 0,0:08:26.61,0:08:29.09,Default,,0,0,0,,[CYBORG] IT MAY NOT LOOK LIKE IT,\NBUT THIS IS STILL AMERICA,
+Dialogue: 0,0:08:29.17,0:08:30.53,Default,,0,0,0,,SO I SAY WE VOTE.
+Dialogue: 0,0:08:30.61,0:08:32.09,Default,,0,0,0,,WHO'S FOR FULL FRONTAL ASSAULT?
+Dialogue: 0,0:08:32.17,0:08:33.37,Default,,0,0,0,,FIND ROBIN.
+Dialogue: 0,0:08:33.45,0:08:34.61,Default,,0,0,0,,SN EAK ATTACK.
+Dialogue: 0,0:08:34.69,0:08:36.77,Default,,0,0,0,,GERBIL COMMANDOS.
+Dialogue: 0,0:08:37.33,0:08:39.49,Default,,0,0,0,,ACTUALLY,\NTRAINING GERBILS TAKES FOREVER.
+Dialogue: 0,0:08:39.57,0:08:41.09,Default,,0,0,0,,I VOTE FOR STARFIRE.
+Dialogue: 0,0:08:41.17,0:08:42.45,Default,,0,0,0,,[LAUGHS]
+Dialogue: 0,0:08:42.53,0:08:43.89,Default,,0,0,0,,IT'S YOUR PLAN.\NLEAD THE WAY.
+Dialogue: 0,0:08:57.01,0:08:59.77,Default,,0,0,0,,GOT A LOCK ON ROBIN'S LOCATOR\NDEAD AHEAD.
+Dialogue: 0,0:09:03.49,0:09:05.41,Default,,0,0,0,,ROBIN? [GASPS]
+Dialogue: 0,0:09:07.81,0:09:08.93,Default,,0,0,0,,ROBIN!
+Dialogue: 0,0:09:09.01,0:09:10.21,Default,,0,0,0,,HUH?
+Dialogue: 0,0:09:12.13,0:09:13.21,Default,,0,0,0,,[GASPS]
+Dialogue: 0,0:09:13.29,0:09:14.41,Default,,0,0,0,,[SCREAMS]
+Dialogue: 0,0:09:14.77,0:09:16.13,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:09:16.21,0:09:17.53,Default,,0,0,0,,[GROANS]
+Dialogue: 0,0:09:19.97,0:09:21.73,Default,,0,0,0,,{\i1}I'M AFRAID NOT, PET.{\i0}
+Dialogue: 0,0:09:21.81,0:09:24.21,Default,,0,0,0,,JOLLY OL' ROBBY'S HERE WITH ME,
+Dialogue: 0,0:09:24.29,0:09:25.97,Default,,0,0,0,,-SOUND AS A POUND.\N-[WHEEZES]
+Dialogue: 0,0:09:26.05,0:09:27.13,Default,,0,0,0,,BUT IT LOOK\NLIKE YOU LOT
+Dialogue: 0,0:09:27.21,0:09:28.65,Default,,0,0,0,,HAVE WANDERED INTO A TRAP!
+Dialogue: 0,0:09:29.85,0:09:32.25,Default,,0,0,0,,[LAUGHING]
+Dialogue: 0,0:09:40.49,0:09:43.61,Default,,0,0,0,,I DO NOT BELIEVE MY PLAN\NIS GOING TO WORK!
+Dialogue: 0,0:09:43.69,0:09:44.89,Default,,0,0,0,,FIRE!
+Dialogue: 0,0:09:44.97,0:09:46.73,Default,,0,0,0,,[GUNFIRE]
+Dialogue: 0,0:09:51.57,0:09:52.53,Default,,0,0,0,,FIRE!
+Dialogue: 0,0:09:52.61,0:09:53.65,Default,,0,0,0,,[GUNFIRE]
+Dialogue: 0,0:09:58.69,0:10:00.49,Default,,0,0,0,,WHO VOTES FOR\NA FULL FRONTAL ASSAULT?
+Dialogue: 0,0:10:00.57,0:10:03.05,Default,,0,0,0,,DON'T JUST STAND THERE.\NKEEP BLASTING!
+Dialogue: 0,0:10:03.13,0:10:05.77,Default,,0,0,0,,[GUNFIRE]
+Dialogue: 0,0:10:10.49,0:10:11.93,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:10:12.01,0:10:12.97,Default,,0,0,0,,[SHOUTS]
+Dialogue: 0,0:10:16.09,0:10:17.45,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:10:17.69,0:10:18.85,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:10:22.37,0:10:23.33,Default,,0,0,0,,[LAUGHS]
+Dialogue: 0,0:10:23.41,0:10:25.73,Default,,0,0,0,,U.S.A.!\NU.S.A.!
+Dialogue: 0,0:10:25.81,0:10:27.05,Default,,0,0,0,,U.S...
+Dialogue: 0,0:10:27.13,0:10:28.25,Default,,0,0,0,,HUH?
+Dialogue: 0,0:10:30.73,0:10:31.69,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:10:32.33,0:10:33.45,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:10:36.17,0:10:39.01,Default,,0,0,0,,[LAUGHS]
+Dialogue: 0,0:10:42.57,0:10:44.93,Default,,0,0,0,,QUITE A SHOW, EH?\NQUITE ASHOW!
+Dialogue: 0,0:10:45.01,0:10:46.25,Default,,0,0,0,,OH, YES.
+Dialogue: 0,0:10:46.33,0:10:49.61,Default,,0,0,0,,JOLLY OLD ROBBIE DOES LOVE\NTO WATCH THE TELLY, DON'T HE?
+Dialogue: 0,0:10:49.69,0:10:51.49,Default,,0,0,0,,WELL, IN THAT CASE,
+Dialogue: 0,0:10:51.57,0:10:55.41,Default,,0,0,0,,HOW'S ABOUT A LITTLE PREVIEW\NOF COMING ATTRACTIONS?
+Dialogue: 0,0:10:56.41,0:11:00.21,Default,,0,0,0,,{\i1}[MAD{\i0} MOD] {\i1}KING MODDY'S ROYAL ARMY\NIS GONNA RUN ROUGHSHOD{\i0}
+Dialogue: 0,0:11:00.29,0:11:02.21,Default,,0,0,0,,{\i1}OVER YOUR GORMY LITTLE FRIENDS.{\i0}
+Dialogue: 0,0:11:02.61,0:11:05.33,Default,,0,0,0,,{\i1}PITY THERE'S NOTHING YOU CAN DO\NABOUT IT, EH?{\i0}
+Dialogue: 0,0:11:12.53,0:11:13.49,Default,,0,0,0,,[G ROWLS WEAKLY]
+Dialogue: 0,0:11:13.57,0:11:15.13,Default,,0,0,0,,[GRUNTING]
+Dialogue: 0,0:11:18.37,0:11:20.37,Default,,0,0,0,,KEEP FIGHTING!\NWE'RE GONNA WIN!
+Dialogue: 0,0:11:20.45,0:11:21.93,Default,,0,0,0,,YOU SURE ABOUT THAT?
+Dialogue: 0,0:11:25.25,0:11:27.45,Default,,0,0,0,,OKAY,\NSO MUCH FOR MY PLAN.
+Dialogue: 0,0:11:30.73,0:11:32.41,Default,,0,0,0,,[BEAST BOY]\NRUN AWAY!
+Dialogue: 0,0:11:37.13,0:11:38.57,Default,,0,0,0,,{\i1}OFF YOU GO!{\i0}
+Dialogue: 0,0:11:38.65,0:11:41.05,Default,,0,0,0,,{\i1}YOU LOT COULDN'T BEAT\NTHE BRITS IN 1776,{\i0}
+Dialogue: 0,0:11:41.41,0:11:43.49,Default,,0,0,0,,{\i1}AND YOU CAN'T BEAT US NOW!{\i0}
+Dialogue: 0,0:11:43.57,0:11:47.21,Default,,0,0,0,,[LAUGHING]
+Dialogue: 0,0:11:50.25,0:11:52.57,Default,,0,0,0,,THE SKY LOOKS LIKE\NA GIANT BRITISH FLAG.
+Dialogue: 0,0:11:52.65,0:11:54.33,Default,,0,0,0,,THE WHOLE CITY'S GONE HAYWIRE!
+Dialogue: 0,0:11:54.41,0:11:55.93,Default,,0,0,0,,DUDE, TELL ME ABOUT IT.
+Dialogue: 0,0:11:56.01,0:11:57.93,Default,,0,0,0,,BANGERS AND MASH,\NBUBBLE AND SQUEAK,
+Dialogue: 0,0:11:58.01,0:11:59.09,Default,,0,0,0,,TOAD IN THE HOLE?
+Dialogue: 0,0:11:59.17,0:12:01.41,Default,,0,0,0,,DON'T BRITISH PEOPLE\NSPEAK ENGLISH?
+Dialogue: 0,0:12:01.81,0:12:03.61,Default,,0,0,0,,WELL, THAT'S TWO PLANS DOWN.
+Dialogue: 0,0:12:03.69,0:12:04.97,Default,,0,0,0,,AND TWO TO GO.
+Dialogue: 0,0:12:05.05,0:12:07.17,Default,,0,0,0,,OKAY, FIRST, WE'RE GONNA NEED\NA CARGO PLANE
+Dialogue: 0,0:12:07.25,0:12:08.25,Default,,0,0,0,,FULL OF SHAVING CREAM.
+Dialogue: 0,0:12:08.33,0:12:09.29,Default,,0,0,0,,THEN--MMPH!
+Dialogue: 0,0:12:09.37,0:12:13.01,Default,,0,0,0,,MAY I STILL DO THE VOTE\NFOR RAVEN'S SNEAKY ATTACK?
+Dialogue: 0,0:12:13.49,0:12:15.25,Default,,0,0,0,,ALL RIGHT, LISTEN CAREFULLY.
+Dialogue: 0,0:12:15.61,0:12:17.57,Default,,0,0,0,,THIS IS WHAT\NWE'RE GONNA DO. SO...
+Dialogue: 0,0:12:41.09,0:12:43.05,Default,,0,0,0,,GOOD.\NNOW WE JUST HAVE TO...
+Dialogue: 0,0:12:43.45,0:12:44.69,Default,,0,0,0,,[GASPS]
+Dialogue: 0,0:12:47.65,0:12:49.09,Default,,0,0,0,,AND HERE WE ARE AGAIN!
+Dialogue: 0,0:12:49.17,0:12:51.05,Default,,0,0,0,,YOU KNOW,\NTHERE'S AN OLD BRITISH SAYING,
+Dialogue: 0,0:12:51.13,0:12:52.09,Default,,0,0,0,,MY DUCKIES.
+Dialogue: 0,0:12:52.17,0:12:54.85,Default,,0,0,0,,"THOSE WHO DON'T LEARN\NFROM HISTORY ARE DOOMED
+Dialogue: 0,0:12:54.93,0:12:55.89,Default,,0,0,0,,TO REPEAT lT."
+Dialogue: 0,0:12:55.97,0:12:59.77,Default,,0,0,0,,AND YOU LOT ARE AS DOOMED\NAS DOOMED CAN BE!
+Dialogue: 0,0:12:59.85,0:13:02.69,Default,,0,0,0,,[UPBEAT MUSIC PLAYING]
+Dialogue: 0,0:13:06.41,0:13:11.21,Default,,0,0,0,,IJ' OOH, OOH {\i1}N{\i0}
+Dialogue: 0,0:13:11.29,0:13:13.33,Default,,0,0,0,,N' AH, AH IJ'
+Dialogue: 0,0:13:13.41,0:13:16.53,Default,,0,0,0,,H' LA LA LA LA LA LA IJ'
+Dialogue: 0,0:13:16.61,0:13:19.77,Default,,0,0,0,,IJ' DA DA DA\NLA LA N'
+Dialogue: 0,0:13:19.85,0:13:22.89,Default,,0,0,0,,H' LA LA LA LA LA LA IJ'
+Dialogue: 0,0:13:22.97,0:13:26.29,Default,,0,0,0,,IJ' LA LA LA LA\NLA LA LA LA LA {\i1}H'{\i0}
+Dialogue: 0,0:13:26.37,0:13:28.45,Default,,0,0,0,,H' LA LA LA LA LA LA IJ'
+Dialogue: 0,0:13:28.53,0:13:29.69,Default,,0,0,0,,{\i1}N' OH N'{\i0}
+Dialogue: 0,0:13:29.77,0:13:31.89,Default,,0,0,0,,H' LA LA LA LA LA N'
+Dialogue: 0,0:13:31.97,0:13:32.89,Default,,0,0,0,,{\i1}N' OH N'{\i0}
+Dialogue: 0,0:13:32.97,0:13:34.65,Default,,0,0,0,,H' LA LA LA LA LA LA IJ'
+Dialogue: 0,0:13:34.73,0:13:35.97,Default,,0,0,0,,[BELL RINGS]\N{\i1}u{\i0} 0|-| n'
+Dialogue: 0,0:13:36.05,0:13:39.05,Default,,0,0,0,,H' THERE'S SOMETHING HAPPENING N'
+Dialogue: 0,0:13:39.13,0:13:43.01,Default,,0,0,0,,H' LA LA LA LA LA LA IJ'
+Dialogue: 0,0:13:43.09,0:13:44.85,Default,,0,0,0,,IJ' BA BA BA\NBA BA BA IJ'
+Dialogue: 0,0:13:44.93,0:13:46.37,Default,,0,0,0,,H' BAH AH AH H'
+Dialogue: 0,0:13:46.45,0:13:47.89,Default,,0,0,0,,H' BA BA BA BA BA BA N'
+Dialogue: 0,0:13:47.97,0:13:49.37,Default,,0,0,0,,H' BAH AH AH H'
+Dialogue: 0,0:13:49.45,0:13:51.37,Default,,0,0,0,,H' BA BA BA BA BA BA N'
+Dialogue: 0,0:13:51.45,0:13:55.97,Default,,0,0,0,,H' RAINING DOWN\NON THE FOURTH OF JULY PARADE IJ'
+Dialogue: 0,0:13:56.05,0:13:57.85,Default,,0,0,0,,H' BA BA BA BA BA BA N'
+Dialogue: 0,0:13:57.93,0:13:59.33,Default,,0,0,0,,IJ' PARADE IJ'
+Dialogue: 0,0:13:59.41,0:14:01.13,Default,,0,0,0,,H' BA BA BA BA BA IJ'
+Dialogue: 0,0:14:01.21,0:14:06.37,Default,,0,0,0,,H' RAINING DOWN\NON THE FOURTH OF JULY PARADE IJ'
+Dialogue: 0,0:14:16.49,0:14:18.41,Default,,0,0,0,,[GROANING]
+Dialogue: 0,0:14:18.49,0:14:20.65,Default,,0,0,0,,THERE, THERE, OLD MAN.
+Dialogue: 0,0:14:20.73,0:14:22.81,Default,,0,0,0,,AT LEAST\NWE STILL HAVE EACH OTHER.
+Dialogue: 0,0:14:22.89,0:14:25.09,Default,,0,0,0,,[GROWLING]
+Dialogue: 0,0:14:39.01,0:14:40.09,Default,,0,0,0,,CITY HALL.
+Dialogue: 0,0:14:40.17,0:14:41.93,Default,,0,0,0,,WE SHOULD BE ABLE TO HIDE HERE
+Dialogue: 0,0:14:42.01,0:14:44.33,Default,,0,0,0,,TILL MAD MOD'S TANKS COME\NTO TEAR IT DOWN.
+Dialogue: 0,0:14:44.41,0:14:46.93,Default,,0,0,0,,WHOA, THAT WAS\NACTUALLY MORE DEPRESSING
+Dialogue: 0,0:14:47.01,0:14:48.33,Default,,0,0,0,,THAN WHAT I WAS GOING TO SAY.
+Dialogue: 0,0:14:48.61,0:14:50.01,Default,,0,0,0,,DO NOT DESPAIR.
+Dialogue: 0,0:14:50.09,0:14:54.85,Default,,0,0,0,,WE WILL RESCUE ROBIN AND SAVE\NTHE CITY AND STOP THE MAD MOD!
+Dialogue: 0,0:14:54.93,0:14:56.53,Default,,0,0,0,,SOMEHOW.
+Dialogue: 0,0:14:57.53,0:14:58.49,Default,,0,0,0,,WELL, LET'S FACE IT.
+Dialogue: 0,0:14:58.57,0:15:01.09,Default,,0,0,0,,MY GERBIL COMMANDO PLAN IS\NJUST LAME.
+Dialogue: 0,0:15:01.17,0:15:02.17,Default,,0,0,0,,[BEEPING]
+Dialogue: 0,0:15:02.25,0:15:04.41,Default,,0,0,0,,[PATRIOTIC MUSIC PLAYING]
+Dialogue: 0,0:15:04.49,0:15:06.53,Default,,0,0,0,,IT'S NOT ANY WORSE\NTHAN MY PLAN.
+Dialogue: 0,0:15:06.61,0:15:07.61,Default,,0,0,0,,OR MINE.
+Dialogue: 0,0:15:07.69,0:15:08.73,Default,,0,0,0,,OR MINE.
+Dialogue: 0,0:15:09.09,0:15:11.37,Default,,0,0,0,,NOW I KNOW\NHOW GEORGE WASHINGTON FELT
+Dialogue: 0,0:15:11.45,0:15:14.41,Default,,0,0,0,,WHEN NAPOLEON BEAT HIM\NAT PEARL HARBOR.
+Dialogue: 0,0:15:14.49,0:15:17.13,Default,,0,0,0,,WELL, HE'S RIGHT\NABOUT ONE THING.
+Dialogue: 0,0:15:17.21,0:15:18.93,Default,,0,0,0,,THIS IS HOPELESS.
+Dialogue: 0,0:15:19.01,0:15:20.85,Default,,0,0,0,,WE TRIED EVERYTHING\NWE COULD THINK OF.
+Dialogue: 0,0:15:20.93,0:15:22.01,Default,,0,0,0,,NOTHING WORKED.
+Dialogue: 0,0:15:22.09,0:15:23.05,Default,,0,0,0,,BUT WHY NOT?
+Dialogue: 0,0:15:23.13,0:15:24.89,Default,,0,0,0,,WE'RE DEALING WITH\NA SCRAWNY LITTLE STICK MAN
+Dialogue: 0,0:15:24.97,0:15:26.17,Default,,0,0,0,,WITH A TRICKED-OUT CANE!
+Dialogue: 0,0:15:26.25,0:15:27.93,Default,,0,0,0,,WHY CAN'T WE BRING HIM DOWN?
+Dialogue: 0,0:15:28.01,0:15:30.49,Default,,0,0,0,,BECAUSE THE MAD MOD WAS RIGHT.
+Dialogue: 0,0:15:30.85,0:15:33.77,Default,,0,0,0,,THE AMERICAN REVOLUTION\NREALLY WAS A HOAX?
+Dialogue: 0,0:15:33.85,0:15:35.09,Default,,0,0,0,,NO.
+Dialogue: 0,0:15:35.17,0:15:37.37,Default,,0,0,0,,HE SAID THOSE\NWHO DO NOT LEARN FROM HISTORY
+Dialogue: 0,0:15:37.45,0:15:38.97,Default,,0,0,0,,ARE DOOMED TO REPEAT IT.
+Dialogue: 0,0:15:39.05,0:15:41.09,Default,,0,0,0,,WE HAVE FAILED TO LEARN\NFROM THE HISTORY
+Dialogue: 0,0:15:41.17,0:15:43.21,Default,,0,0,0,,MAD MOD IS ATTEMPTING\NTO REWRITE.
+Dialogue: 0,0:15:43.29,0:15:46.25,Default,,0,0,0,,YOUR DEMOCRACY IS NOT MERELY\NABOUT VOTING.
+Dialogue: 0,0:15:46.33,0:15:48.25,Default,,0,0,0,,IT IS ABOUT COMPROMISE.
+Dialogue: 0,0:15:48.33,0:15:51.45,Default,,0,0,0,,OUT OF MANY DIFFERENT PEOPLE,\NYOU MAKE ONE COUNTRY.
+Dialogue: 0,0:15:51.53,0:15:55.45,Default,,0,0,0,,OUT OF MANY FLAWED IDEAS,\NYOU CREATE ONE THAT WORKS.
+Dialogue: 0,0:15:55.73,0:15:57.85,Default,,0,0,0,,WE DON'T NEED\NFOUR DIFFERENT PLANS.
+Dialogue: 0,0:15:57.93,0:15:59.69,Default,,0,0,0,,WE JUST NEED ONE.
+Dialogue: 0,0:16:04.57,0:16:07.13,Default,,0,0,0,,[PATRIOTIC MUSIC PLAYING]
+Dialogue: 0,0:16:32.57,0:16:34.25,Default,,0,0,0,,THAT'S RIGHT,\NME DUCKIES.
+Dialogue: 0,0:16:34.33,0:16:37.97,Default,,0,0,0,,YOU LOVE KING MODDY.\NYOU LOVE BEING BRITS.
+Dialogue: 0,0:16:38.05,0:16:40.77,Default,,0,0,0,,SILLY OLD AMERICA'S\NA THING OF THE PAST.
+Dialogue: 0,0:16:40.85,0:16:42.89,Default,,0,0,0,,[GROANING]
+Dialogue: 0,0:16:44.57,0:16:47.53,Default,,0,0,0,,I BET YOU'D LIKE THIS,\NWOULDN'T YOU, OLD CHUM?
+Dialogue: 0,0:16:47.61,0:16:50.01,Default,,0,0,0,,WELL, WHAT'S STOPPING YOU?
+Dialogue: 0,0:16:50.09,0:16:51.05,Default,,0,0,0,,GO AHEAD AND...
+Dialogue: 0,0:16:51.13,0:16:53.89,Default,,0,0,0,,[EXPLOSIONS]
+Dialogue: 0,0:16:54.21,0:16:55.53,Default,,0,0,0,,WHOA!
+Dialogue: 0,0:16:55.61,0:16:58.25,Default,,0,0,0,,OI! WHO TOLD YOU LOT TO STOP?
+Dialogue: 0,0:16:58.33,0:16:59.73,Default,,0,0,0,,KEEP MARCHING!
+Dialogue: 0,0:16:59.81,0:17:03.41,Default,,0,0,0,,MY BRITISH SUBJECTS\NARE IN THE MIDDLE OF ADORING ME.
+Dialogue: 0,0:17:19.61,0:17:22.49,Default,,0,0,0,,MAN, I BET EVEN REAL BRITISH\NPEOPLE DON'T LIKE YOU.
+Dialogue: 0,0:17:22.57,0:17:24.17,Default,,0,0,0,,A FRONTAL ASSAULT?
+Dialogue: 0,0:17:24.25,0:17:26.33,Default,,0,0,0,,HAVEN'T YOU SPROGS TRIED\NTHAT ALREADY?
+Dialogue: 0,0:17:26.41,0:17:27.49,Default,,0,0,0,,[GASPS]
+Dialogue: 0,0:17:27.97,0:17:29.81,Default,,0,0,0,,RIGHT!\NDESTROY THEM!
+Dialogue: 0,0:17:40.85,0:17:41.93,Default,,0,0,0,,[CAWS]
+Dialogue: 0,0:17:43.65,0:17:44.61,Default,,0,0,0,,HUH?
+Dialogue: 0,0:17:44.69,0:17:45.65,Default,,0,0,0,,[CAWS]
+Dialogue: 0,0:17:45.73,0:17:46.97,Default,,0,0,0,,[SHOUTS]
+Dialogue: 0,0:17:49.49,0:17:51.17,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:17:58.01,0:17:59.05,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:18:04.53,0:18:06.01,Default,,0,0,0,,[ROARS]
+Dialogue: 0,0:18:12.93,0:18:14.09,Default,,0,0,0,,[ROAR$[
+Dialogue: 0,0:18:32.97,0:18:34.13,Default,,0,0,0,,[SHOUTS]
+Dialogue: 0,0:18:44.81,0:18:45.89,Default,,0,0,0,,[SHOUTS]
+Dialogue: 0,0:19:09.65,0:19:10.65,Default,,0,0,0,,[SHOUTS]
+Dialogue: 0,0:19:10.73,0:19:12.37,Default,,0,0,0,,[GRUNTING]
+Dialogue: 0,0:19:19.81,0:19:21.01,Default,,0,0,0,,JOLLY GOOD, BOYS.
+Dialogue: 0,0:19:21.09,0:19:23.57,Default,,0,0,0,,SHOW THESE YANKS\NWHO'S KING AROUND HERE.
+Dialogue: 0,0:19:25.49,0:19:26.77,Default,,0,0,0,,[MOANS]
+Dialogue: 0,0:19:27.37,0:19:29.01,Default,,0,0,0,,[GROWLING]
+Dialogue: 0,0:19:30.53,0:19:31.45,Default,,0,0,0,,[GRUNTING]
+Dialogue: 0,0:19:31.53,0:19:32.97,Default,,0,0,0,,FIRE!
+Dialogue: 0,0:19:35.25,0:19:37.17,Default,,0,0,0,,[STARFIRE SCREAMING]
+Dialogue: 0,0:19:37.49,0:19:39.45,Default,,0,0,0,,[LAUGHS]
+Dialogue: 0,0:19:45.57,0:19:47.53,Default,,0,0,0,,WHAT ASURPRISE,\NMY DUCKIES.
+Dialogue: 0,0:19:47.81,0:19:49.97,Default,,0,0,0,,YOUR LITTLE PLAN DIDN'T WORK!
+Dialogue: 0,0:19:52.33,0:19:54.77,Default,,0,0,0,,SAY, WHERE'S THE GREEN ONE?
+Dialogue: 0,0:19:54.85,0:19:56.37,Default,,0,0,0,,RUN AWAY, HAS HE?
+Dialogue: 0,0:19:56.45,0:19:59.05,Default,,0,0,0,,THE GREEN ONE IS OUR PLAN!
+Dialogue: 0,0:19:59.13,0:20:00.97,Default,,0,0,0,,BEAST BOY, GO!
+Dialogue: 0,0:20:03.25,0:20:04.77,Default,,0,0,0,,[SHOUTS]\NSTOP!
+Dialogue: 0,0:20:04.85,0:20:06.73,Default,,0,0,0,,[LAUGHING]
+Dialogue: 0,0:20:06.81,0:20:08.01,Default,,0,0,0,,AH, YOU KIDDER!
+Dialogue: 0,0:20:08.09,0:20:09.57,Default,,0,0,0,,OH, THAT TICKLES!\NOH!
+Dialogue: 0,0:20:09.65,0:20:10.89,Default,,0,0,0,,OH, STOP IT!
+Dialogue: 0,0:20:10.97,0:20:12.77,Default,,0,0,0,,[SCREAMING]
+Dialogue: 0,0:20:12.85,0:20:14.01,Default,,0,0,0,,[GRUNTS]
+Dialogue: 0,0:20:15.29,0:20:16.37,Default,,0,0,0,,FIRE!
+Dialogue: 0,0:20:24.25,0:20:25.21,Default,,0,0,0,,HA!
+Dialogue: 0,0:20:32.01,0:20:33.61,Default,,0,0,0,,[GASPS]
+Dialogue: 0,0:20:35.05,0:20:36.53,Default,,0,0,0,,NOW, NOW, OLD BEAN,
+Dialogue: 0,0:20:36.61,0:20:39.65,Default,,0,0,0,,LET'S NOT DO ANYTHING HASTY.
+Dialogue: 0,0:20:40.17,0:20:41.57,Default,,0,0,0,,[SCREAMS]
+Dialogue: 0,0:20:42.61,0:20:43.93,Default,,0,0,0,,[GROANS]
+Dialogue: 0,0:20:46.45,0:20:47.41,Default,,0,0,0,,[GASPS]
+Dialogue: 0,0:20:47.49,0:20:49.81,Default,,0,0,0,,NO!
+Dialogue: 0,0:20:59.65,0:21:00.77,Default,,0,0,0,,UGH...
+Dialogue: 0,0:21:00.85,0:21:02.13,Default,,0,0,0,,UH...\NUH...
+Dialogue: 0,0:21:02.21,0:21:03.81,Default,,0,0,0,,HELLO, GOV'NOR.
+Dialogue: 0,0:21:03.89,0:21:05.73,Default,,0,0,0,,JUST LIKE OLD TIMES,\NHUH?
+Dialogue: 0,0:21:06.01,0:21:07.21,Default,,0,0,0,,[STARFIRE]\NROBIN!
+Dialogue: 0,0:21:07.29,0:21:09.09,Default,,0,0,0,,YOU ARE UNWRINKLED!
+Dialogue: 0,0:21:10.01,0:21:11.41,Default,,0,0,0,,WHAT TOOK YOU GUYS SO LONG?
+Dialogue: 0,0:21:11.49,0:21:14.41,Default,,0,0,0,,WE JUST NEEDED A LITTLE TIME\NTO BRUSH UP ON OUR HISTORY.
+Dialogue: 0,0:21:15.97,0:21:17.57,Default,,0,0,0,,UH, ROBIN...
+Dialogue: 0,0:21:17.65,0:21:18.93,Default,,0,0,0,,HUH?
+Dialogue: 0,0:21:19.01,0:21:20.21,Default,,0,0,0,,WHERE DID HE...
+Dialogue: 0,0:21:22.61,0:21:23.89,Default,,0,0,0,,[LAUGHS NERVOUSLY]
+Dialogue: 0,0:21:24.81,0:21:28.45,Default,,0,0,0,,OKAY, REALLY NOT SOMETHING\NI NEEDED TO SEE.
+Dialogue: 0,0:21:47.57,0:21:50.17,Default,,0,0,0,,IJ' TEEN TITANS {\i1}H'{\i0}
+Dialogue: 0,0:21:50.25,0:21:52.89,Default,,0,0,0,,IJ' TEEN TITANS, LET'S GO {\i1}H'{\i0}
+Dialogue: 0,0:21:52.97,0:21:55.81,Default,,0,0,0,,IJ' TEEN TITANS {\i1}H'{\i0}
+Dialogue: 0,0:21:55.89,0:21:58.49,Default,,0,0,0,,IJ' TEEN TITANS, LET'S GO {\i1}H'{\i0}
+Dialogue: 0,0:21:58.57,0:22:01.37,Default,,0,0,0,,IJ' TEEN TITANS {\i1}H'{\i0}
+Dialogue: 0,0:22:01.45,0:22:04.53,Default,,0,0,0,,IJ' TEEN TITANS, LET'S GO {\i1}H'{\i0}
